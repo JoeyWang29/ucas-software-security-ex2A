@@ -1,0 +1,4 @@
+[x] Starting local process './rop'
+[+] Starting local process './rop': pid 2294
+[+] ret2syscall: shell obtained!
+[*] Process './rop' stopped with exit code 0 (pid 2294)

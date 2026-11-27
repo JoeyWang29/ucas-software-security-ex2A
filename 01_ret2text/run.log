@@ -1,0 +1,4 @@
+[x] Starting local process './ret2text'
+[+] Starting local process './ret2text': pid 2274
+[+] ret2text: shell obtained!
+[*] Process './ret2text' stopped with exit code -11 (SIGSEGV) (pid 2274)
