@@ -1,0 +1,4 @@
+[x] Starting local process './ret2libc1'
+[+] Starting local process './ret2libc1': pid 2301
+[+] ret2libc1: shell obtained!
+[*] Process './ret2libc1' stopped with exit code -11 (SIGSEGV) (pid 2301)
