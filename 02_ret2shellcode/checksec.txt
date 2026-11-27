@@ -1,0 +1,10 @@
+[*] '/home/user/Doubao/chats/38456889635657474/ex2A/王恩泽_202628007329016_ex2A_src/02_ret2shellcode/ret2shellcode'
+    Arch:       i386-32-little
+    RELRO:      Partial RELRO
+    Stack:      No canary found
+    NX:         NX enabled on new kernels
+    PIE:        No PIE (0x8048000)
+    Stack:      Executable
+    RWX:        Has RWX segments
+    Stripped:   No
+    Debuginfo:  Yes

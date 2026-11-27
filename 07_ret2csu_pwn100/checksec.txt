@@ -1,0 +1,6 @@
+[*] '/home/user/Doubao/chats/38456889635657474/ex2A/王恩泽_202628007329016_ex2A_src/07_ret2csu_pwn100/pwn100'
+    Arch:       amd64-64-little
+    RELRO:      Partial RELRO
+    Stack:      No canary found
+    NX:         NX enabled
+    PIE:        No PIE (0x400000)
