@@ -1,6 +1,6 @@
 [x] Starting local process './ret2shellcode'
 [!] ASLR is disabled!
-[+] Starting local process './ret2shellcode': pid 2283
+[+] Starting local process './ret2shellcode': pid 2961
 [*] '/lib32/libc.so.6'
     Arch:       i386-32-little
     RELRO:      Partial RELRO
@@ -11,5 +11,7 @@
     IBT:        Enabled
 [*] libc base = 0x2a82b000, push esp; ret = 0x2a84d095
 [*] shellcode length = 44
+bye bye ~RET2SHELLCODE_PWNED
+uid=1234(user) gid=1234(user) groups=1234(user)
 [+] ret2shellcode: shell obtained!
-[*] Process './ret2shellcode' stopped with exit code 0 (pid 2283)
+[*] Process './ret2shellcode' stopped with exit code 0 (pid 2961)

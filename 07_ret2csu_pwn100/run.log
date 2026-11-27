@@ -13,8 +13,10 @@
     SHSTK:      Enabled
     IBT:        Enabled
 [x] Starting local process './pwn100'
-[+] Starting local process './pwn100': pid 2346
-[*] puts @ 0x7f77e98cdda0
-[+] libc base = 0x7f77e984d000, execve = 0x7f77e9937fc0
+[+] Starting local process './pwn100': pid 3011
+[*] puts @ 0x7f3e88b0ada0
+[+] libc base = 0x7f3e88a8a000, execve = 0x7f3e88b74fc0
+RET2CSU_PWNED
+uid=1234(user) gid=1234(user) groups=1234(user)
 [+] ret2csu (pwn100): shell obtained!
-[*] Stopped process './pwn100' (pid 2346)
+[*] Stopped process './pwn100' (pid 3011)

